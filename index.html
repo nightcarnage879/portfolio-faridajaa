@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farid Ajaa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="animated-bg"></div>
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="loading-content">
+            <div class="icon-wrapper">
+                <div class="rotating-ring"></div>
+                <div class="rotating-ring ring-2"></div>
+                <i class="fa-solid fa-laptop-code main-icon hidden"></i>
+                <div class="glow-effect"></div>
+            </div>
+            <h1 id="loading-text" class="hidden"><span class="text-typing"></span><span class="cursor-blink">|</span></h1>
+            <div class="progress-container hidden">
+                <div class="progress-bar"></div>
+            </div>
+            <div class="sub-icons hidden">
+                <div class="icon-item">
+                    <i class="fa-brands fa-github"></i>
+                    <div class="icon-tooltip">GitHub</div>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-code"></i>
+                    <div class="icon-tooltip">Code</div>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-user"></i>
+                    <div class="icon-tooltip">Developer</div>
+                </div>
+            </div>
+            <h2 id="designer-text" class="hidden">Designed by <span class="highlight">Farid</span></h2>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo"><span>F</span>arid</div>
+        <div class="nav-right">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <i class="fas fa-moon theme-icon" id="theme-icon"></i>
+            </button>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Project</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-left scroll-animate-left">
+            <img src="images/img2.jpg" alt="Profile" class="profile-img scroll-fade-in">
+        </div>
+        <div class="hero-right scroll-animate-right">
+            <p class="intro scroll-fade-in" style="--delay: 0.1s">Hello I'm <span class="typing-container"><span id="typing-text"></span><span class="cursor"></span></span></p>
+            <h1 class="hero-name scroll-fade-in" style="--delay: 0.2s">Muhammad Farid</h1>
+            <p class="hero-description scroll-fade-in" style="--delay: 0.3s">
+                Saya seorang developer pengembangan website yang berpengalaman dalam membangun aplikasi web modern dan responsif menggunakan teknologi codingan terkini seperti HTML, CSS, dan JavaScript yang populer.</p>
+            <div class="hero-buttons scroll-fade-in" style="--delay: 0.4s">
+                <a href="#" class="btn">Download CV</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+            <div class="social-links scroll-fade-in" style="--delay: 0.5s">
+                <a href="https://wa.me/6288809645345" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.github.com/nightcarnage8" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/farid.atrsyh" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://discord.com/users/farid_08_80222" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title scroll-fade-in">About Me :</h2>
+            <div class="about-content">
+                <div class="about-text scroll-animate-left">
+                    <p class="scroll-fade-in" style="--delay: 0.1s">I'm a creative front-end developer passionate about building modern and responsive web experiences.
+                        My journey began with a love for design and evolved into a deep curiosity for how the web works — combining
+                        logic with creativity to bring ideas to life.
+                        When I'm not coding, I enjoy learning new technologies, improving my projects,
+                        and exploring better ways to make the web faster and more engaging.
+                        I believe in continuous learning, attention to detail, and the power of clean, meaningful design.</p>
+                    
+                    <p class="scroll-fade-in" style="--delay: 0.2s; margin-top: 2rem;">Saya seorang pengembang front-end kreatif yang bersemangat membangun pengalaman web yang modern dan responsif.
+                        Perjalanan saya dimulai dengan kecintaan pada desain dan berkembang menjadi rasa ingin tahu yang mendalam tentang cara kerja web — menggabungkan
+                        logika dengan kreativitas untuk mewujudkan ide.
+                        Di luar coding, saya senang mempelajari teknologi baru, menyempurnakan proyek saya,
+                        dan mengeksplorasi cara yang lebih baik untuk membuat web lebih cepat dan lebih menarik.
+                        Saya percaya pada pembelajaran berkelanjutan, perhatian terhadap detail, dan kekuatan desain yang bersih dan bermakna.</p>
+                    <div class="skills scroll-fade-in" style="--delay: 0.3s">
+                        <h3>Skills :</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag scroll-fade-in" style="--delay: 0.4s">HTML</span>
+                            <span class="skill-tag scroll-fade-in" style="--delay: 0.5s">CSS</span>
+                            <span class="skill-tag scroll-fade-in" style="--delay: 0.6s">JavaScript</span>
+                            <span class="skill-tag scroll-fade-in" style="--delay: 0.7s">Node.js</span>
+                            <span class="skill-tag scroll-fade-in" style="--delay: 0.8s">Python</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image scroll-animate-right">
+                    <img src="images/img5.jpg" alt="About Image" class="about-img scroll-fade-in">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title scroll-fade-in">Projects :</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item scroll-fade-in-up" style="--delay: 0.1s">
+                    <div class="portfolio-image">
+                        <img src="images/Cleveroad.jpg" alt="Project 1">
+                        <div class="portfolio-overlay">
+                            <h3>E-Commerce Website</h3>
+                            <p>Full-stack web development with React and Node.js</p>
+                            <a href="#" class="btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item scroll-fade-in-up" style="--delay: 0.2s">
+                    <div class="portfolio-image">
+                        <img src="images/Game Dashboard Design.jpg" alt="Project 2">
+                        <div class="portfolio-overlay">
+                            <h3>Mobile Banking App</h3>
+                            <p>UI/UX design and React Native development</p>
+                            <a href="#" class="btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item scroll-fade-in-up" style="--delay: 0.3s">
+                    <div class="portfolio-image">
+                        <img src="images/img4.jpg" alt="Project 3">
+                        <div class="portfolio-overlay">
+                            <h3>Portfolio Website</h3>
+                            <p>Responsive design with modern animations</p>
+                            <a href="https://my-portofolio-farid.vercel.app" class="btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item scroll-fade-in-up" style="--delay: 0.4s">
+                    <div class="portfolio-image">
+                        <img src="images/Task manager app.jpg" alt="Project 4">
+                        <div class="portfolio-overlay">
+                            <h3>Task Management Tool</h3>
+                            <p>Collaborative platform with real-time updates</p>
+                            <a href="#" class="btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item scroll-fade-in-up" style="--delay: 0.5s">
+                    <div class="portfolio-image">
+                        <img src="images/WordPress dashboard design concept.jpg" alt="Project 5">
+                        <div class="portfolio-overlay">
+                            <h3>Data Visualization Dashboard</h3>
+                            <p>Interactive charts and analytics using D3.js</p>
+                            <a href="#" class="btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item scroll-fade-in-up" style="--delay: 0.6s">
+                    <div class="portfolio-image">
+                        <img src="images/Dashboard - Social Media Analytics.jpg" alt="Project 6">
+                        <div class="portfolio-overlay">
+                            <h3>Social Media Platform</h3>
+                            <p>Full-featured app with user authentication</p>
+                            <a href="#" class="btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <section id="resume" class="section">
+    <div class="container">
+        <h2 class="section-title">Resume :</h2>
+        <div class="resume-content">
+            <div class="resume-left">
+                <h3>Experience</h3>
+                <div class="experience-item">
+                    <h4>Frontend Developer (Freelancer)</h4>
+                    <p class="company">Self-employed</p>
+                    <p class="date">2025 - Present</p>
+                    <p>Creating and designing modern, responsive, and animated websites using HTML, CSS, and JavaScript. Focused on smooth user experiences and creative UI effects.</p>
+                </div>
+                <h3>Certifications</h3>
+                <ul class="certifications">
+                    <li>Responsive Web Design - FreeCodeCamp</li>
+                    <li>JavaScript Algorithms & Data Structures</li>
+                    <li>Frontend Developer - Meta (Courserce)</li>
+                    <li>Git & GitHub Mastery</li>
+                </ul>
+            </div>
+            <div class="resume-right">
+                <h3>Education</h3>
+                <div class="education-item">
+                    <h4>Bachelor’s Degree in Computer Science</h4>
+                    <p class="university">USTHB (University of Science and Technology Houari Boumediene)</p>
+                    <p class="date">2024 - Present</p>
+                    <p>Currently a 2nd-year student specializing in computer science, learning algorithms, programming, and web technologies.</p>
+                </div>
+                <div class="education-item">
+                    <h4>High School Diploma</h4>
+                    <p class="university">SMKN 1 Gunung Putri</p>
+                    <p class="date">- 2023</p>
+                    <p>Graduated from a scientific field with strong foundations in mathematics and computer basics.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="blog" class="section">
+        <div class="container">
+            <h2 class="section-title">Blog :</h2>
+            <div class="blog-grid">
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Web Development Workspace">
+                    </div>
+                    <div class="blog-content">
+                        <h3>The Future of Web Development</h3>
+                        <p class="blog-meta">Posted on January 15, 2024</p>
+                        <p>Exploring the latest trends in web development including AI integration, serverless architecture, and progressive web apps. Learn how these technologies are shaping the future of digital experiences and what developers need to know to stay ahead.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80
+" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Mastering React Hooks</h3>
+                        <p class="blog-meta">Posted on February 10, 2024</p>
+                        <p>A comprehensive guide to using React hooks effectively in modern applications, with practical examples and best practices. Discover how useState, useEffect, and custom hooks can simplify your component logic and improve code reusability.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80
+" alt="Blog Post 3">
+                    </div>
+                    <div class="blog-content">
+                        <h3>UI/UX Design Principles</h3>
+                        <p class="blog-meta">Posted on March 5, 2024</p>
+                        <p>Essential design principles that every developer should know to create better user experiences and interfaces. Topics include color theory, typography, accessibility, and responsive design techniques.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=800&q=80
+" alt="Blog Post 4">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Building Scalable APIs</h3>
+                        <p class="blog-meta">Posted on April 2, 2024</p>
+                        <p>Best practices for designing and implementing scalable REST APIs with Node.js and Express. Learn about authentication, rate limiting, caching, and database optimization techniques.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80
+" alt="Blog Post 5">
+                    </div>
+                    <div class="blog-content">
+                        <h3>CSS Grid vs Flexbox</h3>
+                        <p class="blog-meta">Posted on May 18, 2024</p>
+                        <p>When to use CSS Grid and when to use Flexbox for modern responsive layouts. Understand the differences, use cases, and how to combine both for optimal layout solutions.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-post">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80
+" alt="Blog Post 6">
+                    </div>
+                    <div class="blog-content">
+                        <h3>DevOps for Developers</h3>
+                        <p class="blog-meta">Posted on June 12, 2024</p>
+                        <p>Introduction to DevOps practices and tools that every developer should be familiar with. Covering CI/CD pipelines, containerization, monitoring, and infrastructure as code.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Me :</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>faridattar005@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+62 888-0964-5345</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Indonesia, Bogor</p>
+                    </div>
+                    <div class="contact-item">
+                    </div>
+                    <div class="social-links-contact">
+                        <a href="https://www.github.com/nightcarnage8" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://discord.com/users/farid_08_80222" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="https://www.instagram.com/farid.atrsyh" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/6288809645345" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="from_name" id="from_name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="from_email" id="from_email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" id="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" id="message" placeholder="Your Message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn" id="submit-btn">
+                        <span id="submit-text">Send Message</span>
+                        <span id="submit-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                    </button>
+                    <div id="form-message" style="margin-top: 15px; text-align: center; display: none;"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
